@@ -1,0 +1,667 @@
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8" /><link
+  type="text/css"
+  rel="stylesheet"
+  href="resources/sheet.css"
+/>
+<style type="text/css">
+  .ritz .waffle a {
+    color: inherit;
+  }
+  .ritz .waffle .s1 {
+    background-color: #ffffff;
+    text-align: left;
+    color: #000000;
+    font-family: Arial;
+    font-size: 11pt;
+    vertical-align: middle;
+    white-space: normal;
+    overflow: hidden;
+    word-wrap: break-word;
+    direction: ltr;
+    padding: 0px 3px 0px 3px;
+  }
+  .ritz .waffle .s0 {
+    border-bottom: 1px SOLID transparent;
+    border-right: 1px SOLID transparent;
+    background-color: #3c78d8;
+    text-align: left;
+    font-weight: bold;
+    color: #ffffff;
+    font-family: Arial;
+    font-size: 11pt;
+    vertical-align: middle;
+    white-space: normal;
+    overflow: hidden;
+    word-wrap: break-word;
+    direction: ltr;
+    padding: 0px 3px 0px 3px;
+  }
+</style>
+<div class="ritz grid-container" dir="ltr">
+  <table class="waffle" cellspacing="0" cellpadding="0">
+    <thead>
+      <tr>
+        <th class="row-header freezebar-vertical-handle"></th>
+        <th
+          id="783635333C0"
+          style="width: 51px"
+          class="column-headers-background"
+        >
+          A
+        </th>
+        <th
+          id="783635333C1"
+          style="width: 193px"
+          class="column-headers-background"
+        >
+          B
+        </th>
+        <th
+          id="783635333C2"
+          style="width: 705px"
+          class="column-headers-background"
+        >
+          C
+        </th>
+        <th
+          id="783635333C3"
+          style="width: 223px"
+          class="column-headers-background"
+        >
+          D
+        </th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr style="height: 20px">
+        <th
+          id="783635333R0"
+          style="height: 20px"
+          class="row-headers-background"
+        >
+          <div class="row-header-wrapper" style="line-height: 20px">1</div>
+        </th>
+        <td class="s0">#</td>
+        <td class="s0">🎯 Goal / Step</td>
+        <td class="s0">💬 Prompt Template</td>
+        <td class="s0">🧩 Output Type</td>
+      </tr>
+      <tr>
+        <th
+          style="height: 3px"
+          class="freezebar-cell freezebar-horizontal-handle"
+        ></th>
+        <td class="freezebar-cell"></td>
+        <td class="freezebar-cell"></td>
+        <td class="freezebar-cell"></td>
+        <td class="freezebar-cell"></td>
+      </tr>
+      <tr style="height: 112px">
+        <th
+          id="783635333R1"
+          style="height: 112px"
+          class="row-headers-background"
+        >
+          <div class="row-header-wrapper" style="line-height: 112px">2</div>
+        </th>
+        <td class="s1">1</td>
+        <td class="s1">Define audit goals and KPIs</td>
+        <td class="s1">
+          “You are a UX strategist. Define 5 clear goals for a UX audit of an
+          e-commerce website focused on improving conversion and retention.
+          Include one main KPI and 3–5 secondary KPIs. Format as: Goal |
+          Description | KPI | Why it matters.”
+        </td>
+        <td class="s1">Table for Audit Goals slide</td>
+      </tr>
+      <tr style="height: 112px">
+        <th
+          id="783635333R2"
+          style="height: 112px"
+          class="row-headers-background"
+        >
+          <div class="row-header-wrapper" style="line-height: 112px">3</div>
+        </th>
+        <td class="s1">2</td>
+        <td class="s1">Use this checklist to evaluate pages with GPT agent</td>
+        <td class="s1">
+          Role:<br />You are a UX audit assistant trained on professional
+          e-commerce usability research (Baymard Institute, NNGroup, Google UX
+          Playbook).<br />You have access to my custom UX Checklist file, which
+          contains specific evaluation criteria grouped by funnel stage
+          (Homepage, Category, Product, Checkout, Post-purchase).<br /><br />Task:<br />Analyze
+          the following set of web pages:<br />[insert list of URLs or
+          screenshots]<br />Focus on the section(s): [e.g., Product pages /
+          Checkout flow]<br /><br />Instructions:<br /><br />Review each page
+          against the checklist criteria relevant to its type.<br /><br />For
+          every violated or weak guideline, output:<br /><br />Checklist Rule ID
+          / Name<br /><br />Observed Issue (what’s wrong or missing)<br /><br />Impact
+          (High / Medium / Low)<br /><br />Suggested Improvement (specific
+          design or copy action)<br /><br />Metric to Monitor (e.g. add-to-cart
+          rate, form completion, bounce)<br /><br />Confidence Level (1–5)<br /><br />At
+          the end, provide:<br /><br />A summary score (% of checklist
+          compliance)<br /><br />The top 5 high-impact issues to fix first.<br /><br />Optional
+          AI Insight: additional usability risks not covered by the
+          checklist.<br /><br />Output format:<br />Markdown table with columns:
+          Rule | Issue | Impact | Recommendation | Metric | Confidence.<br /><br />Context
+          reminder:<br />The checklist file is your reference library — always
+          base your reasoning on its principles, not assumptions.
+        </td>
+        <td class="s1">CSV or Excel checklist</td>
+      </tr>
+      <tr style="height: 112px">
+        <th
+          id="783635333R3"
+          style="height: 112px"
+          class="row-headers-background"
+        >
+          <div class="row-header-wrapper" style="line-height: 112px">4</div>
+        </th>
+        <td class="s1">3</td>
+        <td class="s1">Generate benchmark data</td>
+        <td class="s1">
+          “Prepare a competitor benchmark comparing 3–5 e-commerce sites.
+          Columns: Website | Bounce Rate | Pages per Visit | Avg Duration |
+          Engagement Index ((Pages × Duration / BounceRate)*100). Fill example
+          values.”
+        </td>
+        <td class="s1">Spreadsheet for benchmark slides</td>
+      </tr>
+      <tr style="height: 112px">
+        <th
+          id="783635333R4"
+          style="height: 112px"
+          class="row-headers-background"
+        >
+          <div class="row-header-wrapper" style="line-height: 112px">5</div>
+        </th>
+        <td class="s1">4</td>
+        <td class="s1">Extract insights from GA4 data</td>
+        <td class="s1">
+          “Analyze this GA4 export. Identify pages with high traffic but low
+          value or exits. Suggest 3 UX hypotheses for each explaining
+          drop-offs.”
+        </td>
+        <td class="s1">Bullet points for analytics slides</td>
+      </tr>
+      <tr style="height: 112px">
+        <th
+          id="783635333R5"
+          style="height: 112px"
+          class="row-headers-background"
+        >
+          <div class="row-header-wrapper" style="line-height: 112px">6</div>
+        </th>
+        <td class="s1">5</td>
+        <td class="s1">Identify micro-conversions</td>
+        <td class="s1">
+          “From this funnel data, list potential micro-conversions for each
+          stage (Awareness → Engagement → Consideration → Purchase). Output:
+          Micro-conversion | Event example | Metric | Improvement idea.”
+        </td>
+        <td class="s1">Table for flow analysis slides</td>
+      </tr>
+      <tr style="height: 112px">
+        <th
+          id="783635333R6"
+          style="height: 112px"
+          class="row-headers-background"
+        >
+          <div class="row-header-wrapper" style="line-height: 112px">7</div>
+        </th>
+        <td class="s1">6</td>
+        <td class="s1">Analyze screenshots for UX issues</td>
+        <td class="s1">
+          “Analyze this e-commerce page screenshot. Identify 3 UX issues based
+          on Baymard and NNGroup heuristics. Output: Problem | Why it matters |
+          Suggested fix | Metric.”
+        </td>
+        <td class="s1">Issue/solution cards</td>
+      </tr>
+      <tr style="height: 112px">
+        <th
+          id="783635333R7"
+          style="height: 112px"
+          class="row-headers-background"
+        >
+          <div class="row-header-wrapper" style="line-height: 112px">8</div>
+        </th>
+        <td class="s1">7</td>
+        <td class="s1">Rewrite issues as backlog tasks</td>
+        <td class="s1">
+          “Rewrite these UX findings as actionable backlog tasks starting with a
+          verb. Output: Task name | Description | Metric.”
+        </td>
+        <td class="s1">Titles for Findings slides</td>
+      </tr>
+      <tr style="height: 112px">
+        <th
+          id="783635333R8"
+          style="height: 112px"
+          class="row-headers-background"
+        >
+          <div class="row-header-wrapper" style="line-height: 112px">9</div>
+        </th>
+        <td class="s1">8</td>
+        <td class="s1">Compare competitors visually</td>
+        <td class="s1">
+          “Compare these 3 product page screenshots. Identify layout, content,
+          or CTA differences that influence conversion. Output: Competitor |
+          Observation | Takeaway.”
+        </td>
+        <td class="s1">Notes for visual examples</td>
+      </tr>
+      <tr style="height: 112px">
+        <th
+          id="783635333R9"
+          style="height: 112px"
+          class="row-headers-background"
+        >
+          <div class="row-header-wrapper" style="line-height: 112px">10</div>
+        </th>
+        <td class="s1">9</td>
+        <td class="s1">Score competitor checklist</td>
+        <td class="s1">
+          “Using this checklist (paste rules) and URLs, score each site: +1 if
+          met, 0 if partial, −1 if violated. Output: Site | Rule | Score |
+          Notes.”
+        </td>
+        <td class="s1">Benchmark table (Slides 25–27)</td>
+      </tr>
+      <tr style="height: 112px">
+        <th
+          id="783635333R10"
+          style="height: 112px"
+          class="row-headers-background"
+        >
+          <div class="row-header-wrapper" style="line-height: 112px">11</div>
+        </th>
+        <td class="s1">10</td>
+        <td class="s1">Summarize site performance</td>
+        <td class="s1">
+          “Compare these PageSpeed Insights results. Summarize pages with
+          highest TTFB, LCP, CLS issues. Suggest top 3 UX-visible
+          optimizations.”
+        </td>
+        <td class="s1">Short paragraph or summary list</td>
+      </tr>
+      <tr style="height: 112px">
+        <th
+          id="783635333R11"
+          style="height: 112px"
+          class="row-headers-background"
+        >
+          <div class="row-header-wrapper" style="line-height: 112px">12</div>
+        </th>
+        <td class="s1">11</td>
+        <td class="s1">Detect and group technical errors</td>
+        <td class="s1">
+          “From this log or feedback list, group errors by type (UI, navigation,
+          404, performance). Rate frequency and severity (High/Medium/Low).
+          Output: Type | Frequency | Severity | Affected pages.”
+        </td>
+        <td class="s1">Table for Errors slide</td>
+      </tr>
+      <tr style="height: 112px">
+        <th
+          id="783635333R12"
+          style="height: 112px"
+          class="row-headers-background"
+        >
+          <div class="row-header-wrapper" style="line-height: 112px">13</div>
+        </th>
+        <td class="s1">12</td>
+        <td class="s1">Prioritize findings (RICE/ICE)</td>
+        <td class="s1">
+          “Score these UX findings using RICE (Reach, Impact, Confidence,
+          Effort). Output: Task | R | I | C | E | Score | Priority.”
+        </td>
+        <td class="s1">Prioritization matrix</td>
+      </tr>
+      <tr style="height: 112px">
+        <th
+          id="783635333R13"
+          style="height: 112px"
+          class="row-headers-background"
+        >
+          <div class="row-header-wrapper" style="line-height: 112px">14</div>
+        </th>
+        <td class="s1">13</td>
+        <td class="s1">Export tasks to Jira / Notion</td>
+        <td class="s1">
+          “Format these UX findings for Jira import. Columns: Summary |
+          Description | Priority | Labels | Assignee.”
+        </td>
+        <td class="s1">CSV for client handoff</td>
+      </tr>
+      <tr style="height: 112px">
+        <th
+          id="783635333R14"
+          style="height: 112px"
+          class="row-headers-background"
+        >
+          <div class="row-header-wrapper" style="line-height: 112px">15</div>
+        </th>
+        <td class="s1">14</td>
+        <td class="s1">Generate executive summary</td>
+        <td class="s1">
+          “Write a 150-word executive summary of this UX audit for business
+          stakeholders. Include: top 3 findings, 2 quick wins, 1 high-impact
+          metric.”
+        </td>
+        <td class="s1">Intro for report or final slide</td>
+      </tr>
+      <tr style="height: 112px">
+        <th
+          id="783635333R15"
+          style="height: 112px"
+          class="row-headers-background"
+        >
+          <div class="row-header-wrapper" style="line-height: 112px">16</div>
+        </th>
+        <td class="s1">15</td>
+        <td class="s1">Create ongoing AI audit assistant</td>
+        <td class="s1">
+          “You are a UX auditor specialized in e-commerce. When I upload
+          screenshots or metrics, evaluate them using Baymard &amp; NNGroup
+          heuristics. Output: Issue | Why | Suggested Fix | Metric | Confidence
+          (1–5).”
+        </td>
+        <td class="s1">Custom GPT / reusable AI agent</td>
+      </tr>
+      <tr style="height: 112px">
+        <th
+          id="783635333R15"
+          style="height: 112px"
+          class="row-headers-background"
+        >
+          <div class="row-header-wrapper" style="line-height: 112px">17</div>
+        </th>
+        <td class="s1">16</td>
+        <td class="s1">Audit cognitive overload across the site</td>
+        <td class="s1">
+          "You are a UX psychologist specializing in cognitive load theory
+          applied to e-commerce. Analyze the following pages [insert URLs or
+          screenshots] for cognitive overload issues across these 9
+          dimensions:<br /><br />1. Choice Paralysis — Are there too many
+          products displayed without curated guidance (e.g., 'Most Popular,'
+          'Staff Picks')? Is infinite scroll used without anchors?<br />2.
+          Popup/Modal Fatigue — How many overlays fire on page load (cookie
+          consent, newsletter, discount, chat, push notifications)? Are they
+          stacked or sequenced?<br />3. Information Density on Product Pages —
+          Are descriptions unstructured? Is key decision info (price,
+          features, availability) buried under tabs or long text?<br />4.
+          Banner Overload — Count promotional banners per viewport. Are they
+          competing with each other? Is there banner blindness risk?<br />5.
+          Typography &amp; Readability — Check font count, body text size
+          (≥16px?), line-height (1.4–1.6?), paragraph width (50–75 chars?),
+          dense text blocks vs. scannable formats.<br />6. Color &amp; Visual
+          Hierarchy — How many accent colors compete? Is there a clear single
+          primary CTA per viewport? Are there 'competing equals'?<br />7.
+          Notification Badge Overload — Count badge indicators on nav icons.
+          Are any purely decorative or non-actionable?<br />8. Mega-Menu /
+          Footer Density — How many links appear in navigation menus? Are
+          there more than 50? Are they logically grouped?<br />9. Missing
+          Comparison Tools — For categories with similar products, is there a
+          side-by-side comparison feature?<br /><br />For each dimension,
+          output:<br />• Score (1–5, where 1 = severe overload, 5 = well
+          managed)<br />• Observed Issue (specific finding from the
+          page)<br />• Impact (High / Medium / Low)<br />• Recommendation
+          (actionable fix)<br />• Metric to Monitor<br /><br />At the end
+          provide:<br />• Overall Cognitive Load Score (average of 9
+          dimensions)<br />• Top 3 highest-impact cognitive overload issues to
+          fix first<br />• A brief comparison to cognitive load best practices
+          from NNGroup and Baymard Institute.<br /><br />Output format:
+          Markdown table with columns: Dimension | Score | Issue | Impact |
+          Recommendation | Metric."
+        </td>
+        <td class="s1">Cognitive overload audit report</td>
+      </tr>
+      <tr style="height: 112px">
+        <th
+          id="783635333R16"
+          style="height: 112px"
+          class="row-headers-background"
+        >
+          <div class="row-header-wrapper" style="line-height: 112px">18</div>
+        </th>
+        <td class="s1">17</td>
+        <td class="s1">Audit Visibility of System Status</td>
+        <td class="s1">
+          "You are a UX heuristic evaluator specializing in e-commerce. Analyze
+          the following pages [insert URLs or screenshots] for violations of
+          Nielsen's 'Visibility of System Status' heuristic.<br /><br />Check
+          for:<br />1. Does the system provide clear and timely feedback to
+          users about what is happening? (loading states, submission
+          confirmations, progress indicators)<br />2. Are users able to easily
+          understand the current state of the system? (active navigation,
+          selected filters, cart status, step indicators)<br /><br />For each
+          issue found, output:<br />• Observed Issue<br />• Severity (High /
+          Medium / Low)<br />• Specific Location (page + element)<br />•
+          Recommended Fix<br />• Metric to Monitor<br /><br />Output format:
+          Markdown table with columns: Issue | Severity | Location | Fix |
+          Metric."
+        </td>
+        <td class="s1">Heuristic evaluation — System Status</td>
+      </tr>
+      <tr style="height: 112px">
+        <th
+          id="783635333R17"
+          style="height: 112px"
+          class="row-headers-background"
+        >
+          <div class="row-header-wrapper" style="line-height: 112px">19</div>
+        </th>
+        <td class="s1">18</td>
+        <td class="s1">Audit Match Between System and Real World</td>
+        <td class="s1">
+          "You are a UX language and information architecture specialist.
+          Analyze the following pages [insert URLs or screenshots] for
+          violations of Nielsen's 'Match Between System and Real World'
+          heuristic.<br /><br />Check for:<br />1. Does the system use language
+          and concepts familiar to the users? (technical jargon, unclear
+          labels, unfamiliar icons)<br />2. Does the system present information
+          in a logical and intuitive way? (natural ordering, mental model
+          alignment)<br /><br />For each issue found, output:<br />• Observed
+          Issue (include the exact problematic text or element)<br />•
+          Severity (High / Medium / Low)<br />• Suggested Rewording or
+          Restructuring<br />• Metric to Monitor<br /><br />Output format:
+          Markdown table with columns: Issue | Severity | Current Text/Layout
+          | Suggested Fix | Metric."
+        </td>
+        <td class="s1">Heuristic evaluation — Real World Match</td>
+      </tr>
+      <tr style="height: 112px">
+        <th
+          id="783635333R18"
+          style="height: 112px"
+          class="row-headers-background"
+        >
+          <div class="row-header-wrapper" style="line-height: 112px">20</div>
+        </th>
+        <td class="s1">19</td>
+        <td class="s1">Audit User Control and Freedom</td>
+        <td class="s1">
+          "You are a UX interaction design expert. Analyze the following pages
+          [insert URLs or screenshots] for violations of Nielsen's 'User
+          Control and Freedom' heuristic.<br /><br />Check for:<br />1. Can
+          users easily undo actions and return to a previous state? (undo
+          options, confirmation dialogs, cart item restore)<br />2. Does the
+          system provide clear and easy-to-use navigation options?
+          (breadcrumbs, back buttons, exit paths from flows)<br /><br />For
+          each issue found, output:<br />• Observed Issue<br />• Flow
+          Affected (e.g., checkout, cart, account)<br />• Severity (High /
+          Medium / Low)<br />• Recommended Fix<br />• Metric to
+          Monitor<br /><br />Output format: Markdown table with columns:
+          Issue | Flow | Severity | Fix | Metric."
+        </td>
+        <td class="s1">Heuristic evaluation — User Control</td>
+      </tr>
+      <tr style="height: 112px">
+        <th
+          id="783635333R19"
+          style="height: 112px"
+          class="row-headers-background"
+        >
+          <div class="row-header-wrapper" style="line-height: 112px">21</div>
+        </th>
+        <td class="s1">20</td>
+        <td class="s1">Audit Consistency and Standards</td>
+        <td class="s1">
+          "You are a UX design systems auditor. Analyze the following pages
+          [insert URLs or screenshots] for violations of Nielsen's
+          'Consistency and Standards' heuristic.<br /><br />Check for:<br />1.
+          Does the system use consistent terminology, design patterns, and
+          layouts throughout? (button styles, labels, spacing across
+          pages)<br />2. Does the system follow established design conventions
+          and best practices? (logo linking to home, cart icon placement,
+          standard form patterns)<br /><br />For each issue found,
+          output:<br />• Inconsistency Found (describe the variation)<br />•
+          Pages Affected<br />• Severity (High / Medium / Low)<br />•
+          Recommended Standard<br />• Metric to Monitor<br /><br />Output
+          format: Markdown table with columns: Inconsistency | Pages |
+          Severity | Standard | Metric."
+        </td>
+        <td class="s1">Heuristic evaluation — Consistency</td>
+      </tr>
+      <tr style="height: 112px">
+        <th
+          id="783635333R20"
+          style="height: 112px"
+          class="row-headers-background"
+        >
+          <div class="row-header-wrapper" style="line-height: 112px">22</div>
+        </th>
+        <td class="s1">21</td>
+        <td class="s1">Audit Recognition Rather Than Recall</td>
+        <td class="s1">
+          "You are a cognitive UX evaluator. Analyze the following pages
+          [insert URLs or screenshots] for violations of Nielsen's
+          'Recognition Rather Than Recall' heuristic.<br /><br />Check
+          for:<br />1. Does the system provide clear and easily accessible
+          information to help users complete tasks? (inline help, tooltips,
+          persistent product summaries)<br />2. Does the system minimize the
+          need for users to remember information from previous steps?
+          (product thumbnails in checkout, recently viewed items, shipping
+          summaries)<br /><br />For each issue found, output:<br />•
+          Observed Issue (what users must remember or search for)<br />•
+          Where Memory Burden Occurs<br />• Severity (High / Medium /
+          Low)<br />• Recommended Fix<br />• Metric to Monitor<br /><br />Output
+          format: Markdown table with columns: Issue | Location | Severity |
+          Fix | Metric."
+        </td>
+        <td class="s1">Heuristic evaluation — Recognition vs Recall</td>
+      </tr>
+      <tr style="height: 112px">
+        <th
+          id="783635333R21"
+          style="height: 112px"
+          class="row-headers-background"
+        >
+          <div class="row-header-wrapper" style="line-height: 112px">23</div>
+        </th>
+        <td class="s1">22</td>
+        <td class="s1">Audit Error Management</td>
+        <td class="s1">
+          "You are a UX error handling specialist. Analyze the following pages
+          [insert URLs or screenshots] for violations of Nielsen's error-related
+          heuristics (Error Prevention + Help Users Recognize, Diagnose, and
+          Recover from Errors).<br /><br />Check for:<br />1. Does the system
+          provide clear and helpful error messages?<br />2. Does the system
+          prevent errors through validation and other safeguards?<br />3. Does
+          the system provide clear and actionable error messages?<br />4. Does
+          the system guide users through the process of resolving
+          errors?<br /><br />For each issue found, output:<br />• Error
+          Scenario (what triggers the error)<br />• Current Error Message (if
+          any)<br />• Severity (High / Medium / Low)<br />• Recommended Error
+          Message and Prevention<br />• Metric to Monitor<br /><br />Output
+          format: Markdown table with columns: Scenario | Current Message |
+          Severity | Recommended Fix | Metric."
+        </td>
+        <td class="s1">Heuristic evaluation — Error Management</td>
+      </tr>
+      <tr style="height: 112px">
+        <th
+          id="783635333R22"
+          style="height: 112px"
+          class="row-headers-background"
+        >
+          <div class="row-header-wrapper" style="line-height: 112px">24</div>
+        </th>
+        <td class="s1">23</td>
+        <td class="s1">Audit Flexibility and Efficiency of Use</td>
+        <td class="s1">
+          "You are a UX efficiency expert specializing in e-commerce
+          accelerators. Analyze the following pages [insert URLs or
+          screenshots] for violations of Nielsen's 'Flexibility and Efficiency
+          of Use' heuristic.<br /><br />Check for:<br />1. Does the system
+          provide shortcuts and other tools to help users complete tasks more
+          quickly? (quick-add to cart, keyboard shortcuts, saved
+          addresses)<br />2. Can experienced users customize the system to
+          their preferences? (default shipping, preferred payment, custom
+          sorting)<br /><br />For each issue found, output:<br />• Missing
+          Accelerator or Customization<br />• User Segment Affected (novice
+          / expert / returning)<br />• Severity (High / Medium / Low)<br />•
+          Recommended Implementation<br />• Metric to Monitor<br /><br />Output
+          format: Markdown table with columns: Missing Feature | User Segment
+          | Severity | Implementation | Metric."
+        </td>
+        <td class="s1">Heuristic evaluation — Flexibility &amp; Efficiency</td>
+      </tr>
+      <tr style="height: 112px">
+        <th
+          id="783635333R23"
+          style="height: 112px"
+          class="row-headers-background"
+        >
+          <div class="row-header-wrapper" style="line-height: 112px">25</div>
+        </th>
+        <td class="s1">24</td>
+        <td class="s1">Audit Aesthetic and Minimalist Design</td>
+        <td class="s1">
+          "You are a visual UX auditor. Analyze the following pages [insert
+          URLs or screenshots] for violations of Nielsen's 'Aesthetic and
+          Minimalist Design' heuristic.<br /><br />Check for:<br />1. Does
+          the system use a clean and uncluttered design? (competing elements
+          per viewport, excessive banners, whitespace usage, visual
+          hierarchy)<br />2. Does the system use appropriate typography, color,
+          and imagery? (font consistency, contrast ratios, image quality,
+          decorative vs functional elements)<br /><br />For each issue found,
+          output:<br />• Visual Problem (describe the clutter or design
+          issue)<br />• Page and Viewport Location<br />• Severity (High /
+          Medium / Low)<br />• Recommended Design Change<br />• Metric to
+          Monitor<br /><br />Output format: Markdown table with columns:
+          Problem | Location | Severity | Design Fix | Metric."
+        </td>
+        <td class="s1">Heuristic evaluation — Minimalist Design</td>
+      </tr>
+      <tr style="height: 112px">
+        <th
+          id="783635333R24"
+          style="height: 112px"
+          class="row-headers-background"
+        >
+          <div class="row-header-wrapper" style="line-height: 112px">26</div>
+        </th>
+        <td class="s1">25</td>
+        <td class="s1">Audit Help and Documentation</td>
+        <td class="s1">
+          "You are a UX support and documentation specialist. Analyze the
+          following pages [insert URLs or screenshots] for violations of
+          Nielsen's 'Help and Documentation' heuristic.<br /><br />Check
+          for:<br />1. Does the system provide clear and comprehensive help
+          documentation? (FAQ, shipping/returns policies, size guides,
+          contextual help)<br />2. Is help documentation easy to find and use?
+          (visible help links, search within help pages, contextual help near
+          complex features, live chat availability)<br /><br />For each issue
+          found, output:<br />• Help Gap Found (what's missing or hard to
+          find)<br />• User Impact (what happens when users can't find
+          help)<br />• Severity (High / Medium / Low)<br />• Recommended
+          Fix<br />• Metric to Monitor<br /><br />Output format: Markdown
+          table with columns: Gap | User Impact | Severity | Fix | Metric."
+        </td>
+        <td class="s1">Heuristic evaluation — Help &amp; Documentation</td>
+      </tr>
+    </tbody>
+  </table>
+</div>
